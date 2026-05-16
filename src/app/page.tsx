@@ -66,7 +66,7 @@ export default function LandingPage() {
           href: "#about",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/peaceful-evening_1098-13993.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/peaceful-evening_1098-13993.jpg?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -166,7 +166,7 @@ export default function LandingPage() {
           price: "$3.50",
           rating: 5,
           reviewCount: "128",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-cinnamon-raisins-rolls-wooden-table_23-2148648814.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-cinnamon-raisins-rolls-wooden-table_23-2148648814.jpg?_wi=1",
         },
         {
           id: "2",
@@ -234,7 +234,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/side-view-smiley-woman-working-with-laptop_23-2149429342.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/peaceful-evening_1098-13993.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/peaceful-evening_1098-13993.jpg?_wi=2",
           imageAlt: "modern café seating interior design",
         },
         {
@@ -246,7 +246,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/red-chair-table-cafe_1339-8016.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-green-cup-with-coffee-female-hands_169016-23917.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-green-cup-with-coffee-female-hands_169016-23917.jpg?_wi=1",
           imageAlt: "modern café seating interior design",
         },
         {
@@ -258,7 +258,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/delicious-indian-dosa-assortment_23-2149086041.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-cinnamon-raisins-rolls-wooden-table_23-2148648814.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-cinnamon-raisins-rolls-wooden-table_23-2148648814.jpg?_wi=2",
           imageAlt: "modern café seating interior design",
         },
       ]}
@@ -373,7 +373,7 @@ export default function LandingPage() {
           category: "Coffee",
           title: "The Art of Roasting",
           excerpt: "How we select and roast our beans for peak flavor.",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-green-cup-with-coffee-female-hands_169016-23917.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-green-cup-with-coffee-female-hands_169016-23917.jpg?_wi=2",
           authorName: "Elena R.",
           authorAvatar: "http://img.b2bpic.net/free-photo/high-angle-male-preparing-coffee_23-2148366569.jpg",
           date: "Oct 12, 2023",
